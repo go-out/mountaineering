@@ -2,7 +2,7 @@
 title: "GEAR (EQUIPMENT/ACCESSORY & MISC.)"
 ---
 
-## [EMERGENCY (FIRST AID KIT)](./EMERGENCY.md) - 救急セット
+## [EMERGENCY (FIRST AID KIT)](/mountaineering/emergency/) - 救急セット
 
 ## HYDRATION - 水分補給（給水ギア）
 - [mont-bell クリアボトル アクティブ 1.0L](https://webshop.montbell.jp/goods/disp.php?product_id=1134199) - 細口飲み口＋広口本体（シリコーンパッキンあり）・耐熱90℃ | Φ80×268mm 158g
@@ -29,7 +29,7 @@ title: "GEAR (EQUIPMENT/ACCESSORY & MISC.)"
 
 - [Ziploc 旭化成 ジップロック イージージッパー L](https://amzn.asia/d/0gfzkpgb) - 行動食・濡れ物などの一時保管用
 
-## [UV Care](./UV-Care.md) - 日焼け・日差し・乾燥対策
+## [UV Care](/mountaineering/uv-care/) - 日焼け・日差し・乾燥対策
 
 ___
 
@@ -71,9 +71,9 @@ ___
   - 毛髪の油分を補い、頭皮・毛髪に潤いを与え、フケ・カユミを抑える
   - 登山靴の革部分の乾燥防ぎや、ナイフの刃の簡易的な防錆、固くなったジッパーの滑り改善など、アウトドアギアの簡易メンテナンス
 
-## [MAP/COMPASS](./MAP.md) - 地図・コンパス
+## [MAP/COMPASS](/mountaineering/map/) - 地図・コンパス
 ___
 
 ## 山泊・食事関連
-### [COOKER/FOODS](./FOODS.md) - 調理器具・食料計画
-### [SLEEPING/SHELTER](./SLEEPING.md) - テント・ハンモック・寝袋など
+### [COOKER/FOODS](/mountaineering/foods/) - 調理器具・食料計画
+### [SLEEPING/SHELTER](/mountaineering/sleeping/) - テント・ハンモック・寝袋など

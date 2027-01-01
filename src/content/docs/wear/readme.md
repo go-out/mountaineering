@@ -15,7 +15,7 @@ title: "WEAR"
 
 ---
 
-## [FOOTWEAR](./FOOT.md) - 靴・靴下
+## [FOOTWEAR](/mountaineering/wear/foot/) - 靴・靴下
 
 登山を始めるにあたり最初に投資すべき装備であり、**必ずモンベルやアルペンなどの専門店で、登山用靴下を履いた状態で採寸・試着（下り坂を想定したつま先のゆとり確認）をしてから購入する**
 
@@ -31,7 +31,7 @@ title: "WEAR"
 
 ---
 
-## [BASE LAYER/DRY LAYER](./BASE.md) - 肌着
+## [BASE LAYER/DRY LAYER](/mountaineering/wear/base/) - 肌着
 
 「汗を肌に残さないこと」が快適さと低体温症の防止（安全）に直結する山行の要
 
@@ -48,7 +48,7 @@ title: "WEAR"
 
 ---
 
-## [MIDDLE LAYER](./wear/MIDDLE.md) - 中間着
+## [MIDDLE LAYER](/mountaineering/wear/middle/) - 中間着
 
 ベースレイヤーの上に重ね、日差し・風・体温の変化に細かく対応する行動着の主役
 
@@ -61,7 +61,7 @@ title: "WEAR"
 
 **総額 5,000〜30,000円程度（1人あたり目安）**
 
-### [ACTIVE INSULATION](./INSULATION.md) - 動的保温着（最新フリース素材）
+### [ACTIVE INSULATION](/mountaineering/wear/insulation/) - 動的保温着（最新フリース素材）
 
 - 保温性と通気性を両立し、動いても蒸れにくく身体の冷えを防ぐ行動保温着
 - 山泊、または10月〜3月ごろの寒冷期に登山する場合に限り追加購入（温暖期の日帰り低山では不要）
@@ -70,13 +70,13 @@ title: "WEAR"
 
 **総額 10,000〜30,000円程度**（1人あたり目安）
 
-### [MERINO WOOL](./wear/WOOL.md) - メリノウール
+### [MERINO WOOL](/mountaineering/wear/wool/) - メリノウール
 
 - 連日して同じ肌着を着用するロングトレイルなどで活躍（初心者は一旦保留）
 
 ---
 
-## [OUTERWEAR](./OUTER.md) - 上着（シェルレイヤー・アウター）
+## [OUTERWEAR](/mountaineering/wear/outer/) - 上着（シェルレイヤー・アウター）
 
 雨・風を遮断する「シェル」と、休憩時・寒冷期に熱を閉じ込める「防寒着」
 
