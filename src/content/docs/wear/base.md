@@ -9,15 +9,13 @@ title: "肌着（ベースレイヤー）"
 ## 疎水性ドライレイヤー
 
 - [モンベル ジオライン（検索一覧）](https://webshop.montbell.jp/goods/list_search.php?top_sk=%E3%82%B8%E3%82%AA%E3%83%A9%E3%82%A4%E3%83%B3%C2%AE&__ncforminfo=LPd9iQ3Ki-BWBgebuyIS18bJYlk4vBZaS7ahWKgwg-2IcwUOl6f5Y-unK8wxq1VT-XqwbNpQ-t699rfhH1sJxmyCrQQV1XnL)
-  - L.W.ラウンドネックシャツ・L.W.ブリーフ
-  - M.W.ラウンドネックシャツ Women’s（#1107705）／M.W.タイツ Women’s（#1107710）
+  * L.W.ラウンドネックシャツ／L.W.ブリーフ
+  * M.W.ラウンドネックシャツ Women’s（#1107705）／M.W.タイツ Women’s（#1107710）
 
 * [モンベル トレールタイツ ライト Men’s](https://webshop.montbell.jp/goods/disp.php?product_id=1107792)
 
 - [GOOD FAR GRID-DRY クルーネック スリーブレス](https://goodfar.jp/pages/grid-dry)
-
 - [ファイントラック ドライレイヤーベーシック](https://www.finetrack.com/products/l1-drylayer/drylayer-basic)
-
 - [MILLET ドライナミック メッシュ NS クルー/メッシュ ショートスリーブ](https://www.millet.jp/pages/drynamic)
 
 ## 一枚で着られる行動着（ベース・ミドル兼用）

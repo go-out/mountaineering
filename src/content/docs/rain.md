@@ -9,10 +9,10 @@ title: "RAIN GEAR/WEAR - レインウェア・雨具"
 
 ### UMBRELLA & GLOVES - 傘・防水グローブ
 
-- [EVERNEW Airy L.F umbrella](https://outdoor.evernew.co.jp/products/detail/6377)
+* [EVERNEW Airy L.F umbrella](https://outdoor.evernew.co.jp/products/detail/6377)
   - 重量約88g（親骨50cm）の超軽量折りたたみ傘
 
-* [ショーワグローブ テムレス](https://onlineshop.showaglove.co.jp/search?q=%E3%83%86%E3%83%A0%E3%83%AC%E3%82%B9)
+- [ショーワグローブ テムレス](https://onlineshop.showaglove.co.jp/search?q=%E3%83%86%E3%83%A0%E3%83%AC%E3%82%B9)
   - 透湿防水ポリウレタンを採用した完全防水グローブの定番
 
 ### RAIN PONCHO & SHELTER - ポンチョ・シェルター兼用

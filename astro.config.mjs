@@ -28,9 +28,9 @@ export default defineConfig({
           label: 'GEAR (EQUIPMENT/ACCESSORY & MISC.)',
           items: [
             { label: '基本装備', slug: 'readme' },
-            { label: '救急セット', slug: 'emergency' },
             { label: 'レインウェア・雨具', slug: 'rain' },
             { label: '日焼け・日差し・乾燥対策', slug: 'uv-care' },
+            { label: '救急セット', slug: 'emergency' },
             { label: '地図・コンパス・ナビゲーション', slug: 'map' },
             { label: '調理器具・食料計画', slug: 'foods' },
             { label: 'テント・ハンモック・寝袋など', slug: 'sleeping' },
