@@ -23,11 +23,6 @@ title: "バッグ・サック・ポーチ"
 
 ___
 
-## バッグ
-### [日帰り（小屋泊）向け](/mountaineering/packing/20/) - 20L前後
-### [自己完結型の山行向け](/mountaineering/packing/30/) - 30L前後
-### [複数泊のハードなマウンテニアリング向け](/mountaineering/packing/40/) - 40L以上
-
 ## サコッシュ
 - [アライテント マップサコシュ](https://arai-tent.co.jp/lineup/other/accessory2.html#mapsakosh)
 
@@ -58,6 +53,11 @@ ___
   - [さすがの一言に尽きる！全登山者が求めていた“神アイテム”はモンベルにあった | YAMA HACK](https://yamahack.com/6082)
 
 ___
+
+## バッグ
+### [日帰り（小屋泊）向け](/mountaineering/packing/20/) - 20L前後
+### [自己完結型の山行向け](/mountaineering/packing/30/) - 30L前後
+### [複数泊のハードなマウンテニアリング向け](/mountaineering/packing/40/) - 40L以上
 
 ## CLASSIC UL PACK
 
